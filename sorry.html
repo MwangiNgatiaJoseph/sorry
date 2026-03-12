@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>I'm Sorry ❤️</title>
+
+<style>
+
+body{
+margin:0;
+font-family: 'Segoe UI', sans-serif;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background: linear-gradient(135deg,#ff4e8a,#ff7eb3,#ffb199);
+overflow:hidden;
+color:white;
+}
+
+/* Floating hearts */
+
+.hearts span{
+position:absolute;
+bottom:-50px;
+font-size:20px;
+animation:float 10s linear infinite;
+opacity:0.7;
+}
+
+@keyframes float{
+0%{transform:translateY(0) scale(1);}
+100%{transform:translateY(-110vh) scale(1.5);}
+}
+
+.container{
+text-align:center;
+background: rgba(0,0,0,0.4);
+padding:40px;
+border-radius:25px;
+width:85%;
+max-width:650px;
+box-shadow:0 15px 40px rgba(0,0,0,0.4);
+backdrop-filter: blur(10px);
+animation:fadeIn 2s ease;
+}
+
+h1{
+font-size:42px;
+margin-bottom:10px;
+text-shadow:0 0 10px rgba(255,255,255,0.8);
+}
+
+p{
+font-size:18px;
+line-height:1.8;
+margin:10px 0;
+}
+
+.heart{
+font-size:45px;
+animation:beat 1.3s infinite;
+}
+
+button{
+margin-top:25px;
+padding:14px 28px;
+border:none;
+border-radius:30px;
+font-size:16px;
+background:white;
+color:#ff4e8a;
+cursor:pointer;
+transition:0.3s;
+font-weight:bold;
+}
+
+button:hover{
+transform:scale(1.1);
+background:#ffd6e5;
+}
+
+@keyframes beat{
+0%{transform:scale(1);}
+50%{transform:scale(1.25);}
+100%{transform:scale(1);}
+}
+
+@keyframes fadeIn{
+from{opacity:0; transform:translateY(40px);}
+to{opacity:1; transform:translateY(0);}
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="hearts">
+<span style="left:5%">❤️</span>
+<span style="left:15%; animation-delay:2s">💖</span>
+<span style="left:30%; animation-delay:4s">💗</span>
+<span style="left:45%; animation-delay:1s">❤️</span>
+<span style="left:60%; animation-delay:3s">💖</span>
+<span style="left:75%; animation-delay:5s">💗</span>
+<span style="left:90%; animation-delay:2s">❤️</span>
+</div>
+
+<div class="container">
+
+<div class="heart">❤️</div>
+
+<h1>I'm Truly Sorry</h1>
+
+<p>
+I know I hurt you, and that is something I deeply regret.  
+If I could take back the moments that caused you pain, I would without hesitation.
+</p>
+
+<p>
+You were never just someone in my life —  
+you were someone I loved with my whole heart…  
+and the truth is, I *still love you*. ❤️
+</p>
+
+<p>
+I miss your smile 😊  
+I miss the way you made everything feel lighter ✨  
+And I miss the happiness we shared together.
+</p>
+
+<p>
+If your heart can find even the smallest space to forgive me,  
+I promise I will treasure that chance and never take you for granted again.
+</p>
+
+<p>
+Because loving you was never a mistake…  
+losing you was. 💔
+</p>
+
+<button onclick="showMessage()">Please Forgive Me 🙏</button>
+
+</div>
+
+<script>
+
+function showMessage(){
+alert("No matter what happens, a part of my heart will always belong to you ❤️");
+}
+
+</script>
+
+</body>
+</html
